@@ -14,7 +14,7 @@ public class RestaurantBill {
         double m3 = sc.nextDouble();
 
         double totalPrice = m1 + m2 + m3;
-        double vat = totalPrice * 0.14; // ضريبة 14%
+        double vat = totalPrice * 0.14;
         double finalPrice = totalPrice + vat;
 
         System.out.printf("Total Price: $%.2f%n", totalPrice);
